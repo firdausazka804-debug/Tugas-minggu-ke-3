@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Azka Firdaus Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    
+    <nav>
+      <div class="logo">Azka</div>
+
+     
+      <div class="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+   
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1 class="typing">Hi, I'm Azka Firdaus</h1>
+
+        <p>
+          Mahasiswa yang tertarik pada Web Development dan teknologi digital.
+        </p>
+
+        <div class="hero-btn">
+          <a href="#projects">Lihat Project</a>
+          <a href="#contact">Hubungi Saya</a>
+        </div>
+      </div>
+
+      <div class="hero-img">
+        <img src="foto.jpg" alt="Foto Azka" />
+      </div>
+    </section>
+
+   
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+
+        <p class="about-text">
+          Hii! Saya mahasiswa Sistem Informasi Universitas Muhammadiyah Sumatera Utara 
+          dengan fokus yang kuat pada bidang pengembangan website.
+          Saya memiliki semangat untuk merancang dan membangun solusi web
+          yang tidak hanya fungsional, tetapi juga memiliki desain yang modern, responsif.
+          dan memberikan pengalaman pengguna yang optimal.
+          Dengan terus mengembangkan keterampilan di berbagai teknologi web
+          dan mengikuti perkembangan industri digital.
+          saya berkomitmen untuk menghadirkan produk digital yang berkualitas, efisien, dan berdampak positif.
+        </p>
+      </div>
+    </section>
+
+    
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+
+        <div class="skill">
+          <p>HTML</p>
+          <div class="bar"><div class="html"></div></div>
+        </div>
+
+        <div class="skill">
+          <p>CSS</p>
+          <div class="bar"><div class="css"></div></div>
+        </div>
+
+        <div class="skill">
+          <p>JavaScript</p>
+          <div class="bar"><div class="js"></div></div>
+        </div>
+
+        <div class="skill">
+          <p>Python</p>
+          <div class="bar"><div class="python"></div></div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects I Have Worked On</h2>
+
+        <div class="projects-container">
+          <div class="project-card">
+            <img src="project1.jpg" alt="Project 1" />
+            <div class="project-info">
+              <h3>Website Portfolio</h3>
+              <p>Website portfolio modern menggunakan HTML & CSS.</p>
+              <a href="#">Lihat Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="project2.jpg" alt="Project 2" />
+            <div class="project-info">
+              <h3>Landing Page</h3>
+              <p>Landing page clean untuk bisnis modern.</p>
+              <a href="#">Lihat Project</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="project3.jpg" alt="Project 3" />
+            <div class="project-info">
+              <h3>UI Design</h3>
+              <p>Desain UI modern & minimalis.</p>
+              <a href="#">Lihat Project</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+<section id="contact" class="section">
+  <div class="container">
+    <h2>Contact Me</h2>
+
+    <p style="margin-bottom: 20px;">
+      Hubungi saya langsung melalui platform berikut:
+    </p>
+
+    <div class="social-icons">
+
+      <a href="https://instagram.com/firdaus_azka02" target="_blank">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="https://wa.me/6287824630419" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+
+      <a href="mailto:firdausazka804@gmail.com">
+        <i class="fas fa-envelope"></i>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+    <footer>
+      <p>© 2026 Azka Firdaus</p>
+    </footer>
+
+    
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navMenu = document.querySelector(".nav-menu");
+
+      menuToggle.onclick = () => {
+        navMenu.classList.toggle("active");
+      };
+    </script>
+  </body>
+</html>
